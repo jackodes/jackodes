@@ -2,7 +2,7 @@
 
 <h3>I turn messy data into numbers people trust. Then they export them to Excel.</h3>
 
-<p>I'm Jack, a data engineer with 7+ years of experience, and I still get paid to fix date formats. I also work in AI engineering, teaching LLMs to fix them for me.</p>
+<p>I'm Jack, a data engineer with 7+ years of experience, and I still get paid to fix date formats. I also work in AI engineering, building AI agents to fix them for me. Now I fix the agents.</p>
 
 <p><a href="https://github.com/jackodes"><img src="https://img.shields.io/github/followers/jackodes?label=Follow&amp;style=social" alt="Follow jackodes on GitHub"></a></p>
 
