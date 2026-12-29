@@ -1,32 +1,38 @@
-- 👋 Hi, I’m Jack
-- 👀 I’m interested in Data Science and Data Engineering
-- 📚: I have an MBA degree in Data Engineering
-- 📚: I have a bachelor's degree (BE) in Electrical and Electronic Engineering
+<img src="assets/banner.svg" width="100%" alt="Jackson Kolling. Medallion architecture: bronze is trust me bro, silver has DISTINCT added, gold is a pie chart for the CEO">
 
-- I’m currently working as a Data Engineer
+<h3>I turn messy data into numbers people trust. Then they export them to Excel.</h3>
 
-[![Github](https://img.shields.io/github/followers/jackodes?label=Follow&style=social)](https://github.com/jackodes)
+<p>I'm Jack, a data engineer with 7+ years of experience, and I still get paid to fix date formats. I also work in AI engineering, teaching LLMs to fix them for me.</p>
 
+<p><a href="https://github.com/jackodes"><img src="https://img.shields.io/github/followers/jackodes?label=Follow&amp;style=social" alt="Follow jackodes on GitHub"></a></p>
 
-## 🧰 Languages and Tools:
-<p align="left">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" height="40" style="vertical-align:top; margin:4px">
-<img src="https://seeklogo.com/images/P/pandas-logo-776F6D45BB-seeklogo.com.png" alt="pandas" height="40" style="vertical-align:top; margin:4px">  
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/1280px-Scikit_learn_logo_small.svg.png" alt="scikit" height="40" style="vertical-align:top; margin:4px">  
-<img src="https://logodownload.org/wp-content/uploads/2021/06/google-cloud-logo-5.png" alt="GCP"  height="40" style="vertical-align:top; margin:4px">  
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/667px-Matlab_Logo.png" alt="matlab" height="40" style="vertical-align:top; margin:4px">
+<h2>Stats</h2>
+
+<p>
+<img src="https://streak-stats.demolab.com/?user=jackodes&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;background=0C2A2E&amp;sideNums=FFC94D&amp;sideLabels=F3F6F4&amp;dates=A9BDB9&amp;hide_border=true&amp;border_radius=14&amp;card_width=840&amp;card_height=170" width="100%" alt="Total GitHub contributions">
+</p>
+<p>
+<img src="assets/contributions.svg" width="100%" alt="Bar chart of GitHub contributions per month over the past 12 months">
 </p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="mailto:jacksonkg97@gmail.com" target="_blank"> <img  align="center" src="https://www.logo.wine/a/logo/Gmail/Gmail-Logo.wine.svg" alt="Gmail" width="40" height="40"/></a>
-<a onclick='window.open(this.href,'_blank'); return false;' href="https://www.linkedin.com/in/jacksonkolling"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Linkedin_icon.svg/1024px-Linkedin_icon.svg.png" alt="linkedin" height="40" width="40" /></a>
-<a onclick='window.open(this.href,'_blank'); return false;' href="https://www.instagram.com/kollingj"><img align="center" src="https://cdn-icons-png.flaticon.com/512/408/408758.png" alt="instagram" height="40" width="40" /></a>
+<h2>Languages and tools</h2>
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" height="40">&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/apacheairflow/apacheairflow-original.svg" alt="Apache Airflow" title="Apache Airflow" height="40">&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" height="40">&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" title="AWS" height="40">&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/dbt-icon.svg" alt="dbt" title="dbt" height="40">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/apachekafka/7D8590" alt="Apache Kafka" title="Apache Kafka" height="40">&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/apachespark/apachespark-original.svg" alt="Apache Spark" title="Apache Spark" height="40">
 </p>
 
+<p>Also: <code>SQL</code> <code>Redshift</code> <code>S3</code> <code>Glue</code> <code>Athena</code></p>
 
+<h2>Connect with me</h2>
 
-<!---
-jack3DX/jack3DX is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p>
+<a href="https://www.linkedin.com/in/jacksonkolling"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="36"></a>&nbsp;&nbsp;
+<a href="mailto:jacksonkg97@gmail.com"><img src="https://cdn.simpleicons.org/gmail" alt="Email" height="36"></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/kollingj"><img src="https://cdn.simpleicons.org/instagram" alt="Instagram" height="36"></a>
+</p>
